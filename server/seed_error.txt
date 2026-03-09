@@ -1,0 +1,50 @@
+[dotenv@17.3.1] injecting env (3) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+MongoDB connected
+D:\E commerce\server\node_modules\mongoose\lib\document.js:3420
+    this.$__.validationError = new ValidationError(this);
+                               ^
+
+ValidationError: User validation failed: role: `ADMIN` is not a valid enum value for path `role`.
+    at Document.invalidate (D:\E commerce\server\node_modules\mongoose\lib\document.js:3420:32)
+    at validatePath (D:\E commerce\server\node_modules\mongoose\lib\document.js:3192:13)
+    at async Promise.all (index 3)
+    at async model.$__validate (D:\E commerce\server\node_modules\mongoose\lib\document.js:3133:3)
+    at async model.validate (D:\E commerce\server\node_modules\mongoose\lib\document.js:2702:5)
+    at async model.validateBeforeSavePreSave (D:\E commerce\server\node_modules\mongoose\lib\plugins\validateBeforeSave.js:39:5)
+    at async Kareem.execPre (D:\E commerce\server\node_modules\kareem\index.js:70:24)
+    at async model.$__save (D:\E commerce\server\node_modules\mongoose\lib\model.js:376:5)
+    at async model.save (D:\E commerce\server\node_modules\mongoose\lib\model.js:642:5)
+    at async D:\E commerce\server\node_modules\mongoose\lib\model.js:2778:9 {
+  errors: {
+    role: ValidatorError: `ADMIN` is not a valid enum value for path `role`.
+        at SchemaString.doValidate (D:\E commerce\server\node_modules\mongoose\lib\schemaType.js:1424:13)
+        at validatePath (D:\E commerce\server\node_modules\mongoose\lib\document.js:3184:24)
+        at model.$__validate (D:\E commerce\server\node_modules\mongoose\lib\document.js:3130:21)
+        at async model.validate (D:\E commerce\server\node_modules\mongoose\lib\document.js:2702:5)
+        at async model.validateBeforeSavePreSave (D:\E commerce\server\node_modules\mongoose\lib\plugins\validateBeforeSave.js:39:5)
+        at async Kareem.execPre (D:\E commerce\server\node_modules\kareem\index.js:70:24)
+        at async model.$__save (D:\E commerce\server\node_modules\mongoose\lib\model.js:376:5)
+        at async model.save (D:\E commerce\server\node_modules\mongoose\lib\model.js:642:5)
+        at async D:\E commerce\server\node_modules\mongoose\lib\model.js:2778:9
+        at async Promise.all (index 0) {
+      properties: {
+        validator: [Function (anonymous)],
+        message: '`ADMIN` is not a valid enum value for path `role`.',
+        type: 'enum',
+        enumValues: [ 'user', 'admin' ],
+        path: 'role',
+        fullPath: undefined,
+        value: 'ADMIN',
+        length: 5
+      },
+      kind: 'enum',
+      path: 'role',
+      value: 'ADMIN',
+      reason: undefined,
+      Symbol(mongoose#validatorError): true
+    }
+  },
+  _message: 'User validation failed'
+}
+
+Node.js v24.13.0

@@ -1,0 +1,17 @@
+[dotenv@17.3.1] injecting env (3) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🔐 prevent committing .env to code: https://dotenvx.com/precommit
+Server running on port 5000
+MongoDB connection error: MongoParseError: options usenewurlparser, useunifiedtopology are not supported
+    at parseOptions (D:\E commerce\server\node_modules\mongodb\lib\connection_string.js:272:15)
+    at new MongoClient (D:\E commerce\server\node_modules\mongodb\lib\mongo_client.js:67:61)
+    at NativeConnection.createClient (D:\E commerce\server\node_modules\mongoose\lib\drivers\node-mongodb-native\connection.js:334:14)
+    at NativeConnection.openUri (D:\E commerce\server\node_modules\mongoose\lib\connection.js:1075:34)
+    at Mongoose.connect (D:\E commerce\server\node_modules\mongoose\lib\mongoose.js:471:15)
+    at connectDB (D:\E commerce\server\config\db.js:6:24)
+    at Object.<anonymous> (D:\E commerce\server\app.js:23:1)
+    at Module._compile (node:internal/modules/cjs/loader:1761:14)
+    at Object..js (node:internal/modules/cjs/loader:1893:10)
+    at Module.load (node:internal/modules/cjs/loader:1481:32) {
+  errorLabelSet: Set(0) {}
+}
